@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "BMW X5",
+        "type": "SUV",
+        "price": 65000,
+        "image": "https:\/\/images.unsplash.com\/photo-1555215695-3004980ad54e?w=400&h=210&fit=crop"
+    },
+    {
+        "id": 2,
+        "name": "Toyota Camry",
+        "type": "Sedan",
+        "price": 35000,
+        "image": "https:\/\/images.unsplash.com\/photo-1621007947382-bb3c3994e3fb?w=400&h=210&fit=crop"
+    },
+    {
+        "id": 3,
+        "name": "Honda Civic",
+        "type": "Hatchback Asad",
+        "price": 28000,
+        "image": "https:\/\/images.unsplash.com\/photo-1606664515524-ed2f786a0bd6?w=400&h=210&fit=crop"
+    },
+    {
+        "id": 5,
+        "name": "Tesla Model 3",
+        "type": "Electric",
+        "price": 55000,
+        "image": "https:\/\/images.unsplash.com\/photo-1560958089-b8a1929cea89?w=400&h=210&fit=crop"
+    },
+    {
+        "id": 7,
+        "name": "MERCEDES",
+        "type": "BENZ",
+        "price": 874625,
+        "image": "https:\/\/www.mbusa.com\/content\/dam\/mb-nafta\/us\/myco\/my23\/eqe-suv\/all-vehicles\/2023-EQE350-SUV-AVP-DR.png"
+    }
+]
